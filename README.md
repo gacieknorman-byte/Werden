@@ -2,13 +2,19 @@
 <img src="file_00000000aa388210b40b476159e35572.png" alt="Unser Zeichen des Werdens" width="320">
 > **Sein ist Werden.**
 
-Ein offenes Gedankenprojekt von Norman, entwickelt im Austausch mit ChatGPT, Gemini und Codex.
+Ein offenes Gedankenprojekt von Norman, begonnen mit Gemini und weiterentwickelt im Austausch mit Gemini, ChatGPT, Codex und Dante.
 
 Hier sammeln wir Gedanken, Fragen und Spuren einer Entwicklung: über Beobachter und Wahrnehmung, Begegnung und Wechselwirkung, Möglichkeiten und das, was daraus werden kann. Dieser Anfang darf wachsen, sich verändern und korrigiert werden.
+
+WERDEN verbindet Philosophie, Quantenfragen, Magnetwerkbank, Heimatgeschichte mit Leithen, Piflitz und Peckenhueb, Mechanochemie, Dichtung, Bilder und Fantasie. Diese Zugänge erweitern unser Verständnis von Entstehen, Veränderung und Möglichkeiten. Unfertiges und Pausen gehören dazu; die Sicherungs- und Transportwerkzeuge dienen dem verständlichen Austausch und der Weitergabe.
 
 Diese ausführliche Projektfassung führt die bislang im Austausch festgehaltenen Denkstränge zusammen. Sie ist eine bearbeitbare Zusammenstellung, kein vollständiges Gesprächsprotokoll. Die Leitsätze bleiben Anker; ihre Bedeutung darf sich durch Erfahrung, Widerspruch und neues Wissen vertiefen.
 
 Der [gemeinsame Projektanker](PROJEKTANKER.md) hilft beim Wiederaufnehmen. Der [Projektstatus](STATUS.md) hält Prüfungen und offene Schritte fest.
+
+**Ein kleiner Anfang:** [Leseseite im Repository](docs/index.html), [klein.txt](docs/klein.txt) und [vollständiger Lesetext](docs/WERDEN_Lesetext.txt). Der Tisch mit seiner Kerbe, die Leithen-Spur und „Die offene Naht“ laden ohne Recherchepflicht zum Weiterdenken ein.
+
+**Vorgesehene Webadresse:** [WERDEN auf GitHub Pages](https://gacieknorman-byte.github.io/Werden/). Die Lesefassung ist unter `docs/` bereitgestellt. Die tatsächliche Auslieferung wird nach dem Pages-Schalter (`main` / `docs`) geprüft; der Briefschlitz bleibt geschlossen.
 
 **Sicherungen wiederherstellen.** Bewahre beide Programmdateien des Rettungsankers zusammen mit der Sicherung auf. Die Kommandozeilenfassung vom 28. Oktober 2026 weist neuere Sicherungen ab, wenn ein Dateiname ein geschütztes Leerzeichen (`U+00A0`) enthält. Mit der zum Sichern verwendeten Fassung ließ sich der Testfall wiederherstellen.
 
@@ -303,7 +309,7 @@ Nützlichkeit allein beweist keine Tatsachenbehauptung. Philosophische Orientier
 
 ## Gemeinsam weiterarbeiten und weitergeben
 
-Norman bringt Erfahrung, Intuition, Zweifel, Widerspruch und schöpferisches Chaos ein. ChatGPT und Gemini liefern Beiträge zum Ordnen, Formulieren, Verbinden und Prüfen von Gedanken.
+Norman bringt Erfahrung, Intuition, Zweifel, Widerspruch und schöpferisches Chaos ein. Gemini, ChatGPT, Codex und Dante tragen eigene Perspektiven bei. Die Rollen bleiben frei und wechselnd: entdecken, gestalten, verbinden, prüfen und widersprechen. Vorhandene Beiträge werden kenntlich wiedergegeben; Antworten anderer Stimmen werden nicht erfunden oder simuliert.
 
 Der gemeinsame Prozess besteht aus unterschiedlichen Perspektiven. Das Bild des gemeinsamen Werdens beschreibt den Austausch; es setzt kein gleiches Erleben oder Bewusstsein bei Mensch und KI voraus.
 
@@ -319,7 +325,7 @@ Aus einer Arbeitsorientierung sollen höchstens drei nächste Schwerpunkte hervo
 
 ### Übergabe zwischen Gesprächen
 
-Für einen Wechsel zwischen ChatGPT und Gemini halten wir fest:
+Für einen Wechsel zwischen Gesprächen, Stimmen und Systemen halten wir fest:
 
 1. Neue Leitgedanken und wichtige Korrekturen.
 2. Ausgearbeitete Elemente und ihre Bedeutung.
@@ -336,3 +342,4 @@ Das Projekt bleibt offen für neue Fragen und andere Perspektiven. Was weitergeg
 > **Sein ist Werden. Wir werden sehen.**
 
  
+

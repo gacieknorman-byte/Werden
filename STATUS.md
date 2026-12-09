@@ -1,5 +1,28 @@
 # Werden – Projektstatus
 
+## Stand vom 8. Dezember 2026 – Lesefassung 0.3-live und Dezember-Abgleich
+
+**Lesefassung im Repository unter `docs/` bereitgestellt; GitHub-Pages-Auslieferung noch zu bestätigen.** Dieser Nachtrag verbindet den Dezember-Abgleich mit der redaktionell zusammengeführten Lesefassung 0.3-live. Der vollständige bisherige Status vom 21. November folgt unverändert weiter unten. Jüngere Befunde ergänzen diesen Verlauf; sie gelten jeweils nur in der beschriebenen Reichweite.
+
+### WERDEN und seine Zugänge
+
+WERDEN bleibt der gemeinsame Ausgangspunkt: Entstehen, Veränderung, Möglichkeiten und das, was sich in Begegnungen entwickelt. Philosophie, Quantenfragen, Magnetwerkbank, Heimatgeschichte, Mechanochemie, Dichtung und Fantasie tragen dazu bei. Norman, Gemini, ChatGPT, Codex und Dante arbeiten mit freien, wechselnden Rollen. Pausen und Unfertiges gehören dazu. Für normale Texte gilt Stufe Leicht; eine konkrete Dateiübergabe erhält die dafür passende Paketprüfung. Der [Projektanker](PROJEKTANKER.md) führt diese Orientierung aus.
+
+### Vorbereitete Texte und bestehende Befunde
+
+- **Lesefassung 0.3-live unter `docs/`.** [HTML-Seite](docs/index.html), [kleiner Einstieg](docs/klein.txt), [vollständiger Lesetext](docs/WERDEN_Lesetext.txt) und [Textwegweiser](docs/llms.txt) liegen mit `.nojekyll` zur statischen Auslieferung bereit. Tischgeschichte und Alltagsfrage stehen vor der Leithen-Spur; „Die offene Naht“ bleibt als Dichtung daneben. Entwurfsbanner und `noindex,nofollow` sind entfernt. **Vorgesehene Webadresse:** [https://gacieknorman-byte.github.io/Werden/](https://gacieknorman-byte.github.io/Werden/). Die Veröffentlichung über GitHub Pages ist erst nach der Einstellung `main` / `docs` und erreichbarer Seite bestätigt. Der Briefschlitz nimmt weiterhin keine Einsendungen an.
+- **Leithen.** Die Originalzeilen erweitern die bisherige Reihe 101 (1871), 79 (1875), 88 (1885) um **78 Einwohner und 15 Wohngebäude am 1. Dezember 1900** sowie **67 Einwohner und 13 Wohngebäude am 16. Juni 1925**. Fundstellen: [Ausgabe 1904, bsb00066402, Bild 395, Spalte 661](https://www.digitale-sammlungen.de/de/view/bsb00066402?page=395) und [Ausgabe 1928, bsb00052487, Bild 407, Spalte 678](https://www.digitale-sammlungen.de/de/view/bsb00052487?page=407). Beide Einträge stehen unter Hilgartsberg/Vilshofen. 1900 ist ortsanwesende Bevölkerung, 1925 Wohnbevölkerung mit Gebietsstand 1. Januar 1928 ausgewiesen. Verschiedene Jahre, Bevölkerungsbegriffe und mögliche Wohnstätten-Zuordnungen ergeben keinen isolierten Winter-Sommer-Test. Die Ursache des früheren Unterschieds bleibt offen.
+- **Archivkorrektur.** Die genannten Zählungsakten 446 (1810–1846) und 448 (1858–1868) gehören laut amtlichen Einzelverzeichnungen zu **BayHStA, E 446** und **BayHStA, E 448**, Provenienz Kriegsministerium. Die Zuordnung dieser Titel zu Staatsarchiv Landshut / Bezirksamt Vilshofen ist zu berichtigen. Gelesen wurden die [Verzeichnung E 446](https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++310D90E7-AC94-4C1B-B089-228E2E12A0BE) und [Verzeichnung E 448](https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++12C3552A-868D-4160-8983-53EBCFB38C41), nicht die analogen Akten. Ein lokaler Überlieferungsnachweis für Leithener Haushaltungslisten und ein konkreter Beleg für ihre behauptete Kassation fehlen weiterhin.
+- **Transport v0.2.1 als Prüfvorschlag.** Die getrennte Vorschlagsdatei verbindet die bereits geprüfte Endmarkenkorrektur mit einer Prüfung der genau erlaubten Paketbestandteile. Im signierten Modus gehören Manifest, beide Signaturen und der benannte Datenzweig zusammen; der ausdrücklich gewählte Offline-Modus bestätigt nur Struktur und Hashes. Der Laufbericht vom 8. Dezember unter Linux, Python 3.12.16 und OpenSSL 3.5.9 dokumentiert **8 bestandene Strukturproben**, **16 bestandene unveränderte Originaltests** sowie **14 bestandene gezielte Tests; 1 echter Windows-Junction-Test wurde übersprungen**. Die zusätzlichen Tests verwenden auch beide echten Signaturverfahren. Die acht eingebauten Strukturproben verwenden ihre markierte Testmechanik. Ein ergänzender schlüsselloser Pilot lief unter Linux. Windows-11-, echte Junction- und USB-Abnahme stehen aus; harter Schreibabbruch ist damit nicht geprüft. **v0.2.1 ist ein Prüfvorschlag, keine freigegebene Repo-Release.** Das Rettungsanker-Format `werden-rettungsanker-1` bleibt unverändert.
+
+### Nächste mögliche Schritte
+
+- GitHub Pages auf `main` / `docs` stellen, danach die tatsächlich erreichbare Leseseite und ihre beiden Textpfade öffnen. Den beobachteten Veröffentlichungsstand anschließend datieren. Die offene Geräteprobe hält diese Leseseite nicht auf.
+- Wenn ein Geräteversuch gerade passt: den kleinen schlüssellosen v0.2.1-Piloten zunächst auf Windows und anschließend auf dem USB-Ziel ausführen und die tatsächlich beobachteten Ergebnisse festhalten.
+- Eine freie Frage, ein Bild, ein Gedicht oder eine örtlich und zeitlich passende Quelle kann ebenso der nächste Beitrag zu WERDEN sein. Eine Pause lässt die offenen Möglichkeiten bestehen.
+
+## Historischer Stand – vollständiger bisheriger Inhalt vom 21. November 2026
+
 Stand: 21. November 2026
 
 Zum Wiedereinstieg dient der [gemeinsame Projektanker](PROJEKTANKER.md). Die bisherigen Prüfungen und Haltungsanker bleiben als Bezugspunkte erhalten.
@@ -52,3 +75,4 @@ Mögliche nächste Schritte:
 Leitmotiv: „Erreichbar, aber nicht angreifbar.“
 
 Gemeint ist das Ziel, Zugang zu ermöglichen und vor unbefugten Änderungen zu schützen; begründete Kritik bleibt willkommen. Angestrebt ist öffentliche Lesbarkeit mit bewusst vergebenen Schreibrechten am Original. Die Rechte wurden hier nicht geprüft oder eingerichtet. Das Leitmotiv ist kein Versprechen vollständiger Sicherheit.
+

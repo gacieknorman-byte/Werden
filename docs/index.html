@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WERDEN – Sein ist Werden. Ein offener Denk-, Forschungs- und Entwicklungsraum für Gedanken, Spuren, Quellen und Möglichkeiten.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>WERDEN – Sein ist Werden</title>
+  <style>
+    :root{color-scheme:light;--ink:#14323a;--muted:#4e6268;--paper:#f5f8f8;--line:#cbd7d9;--teal:#086f75;--warm:#a84929;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--teal);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--warm);outline-offset:5px}button,a,summary{-webkit-tap-highlight-color:transparent}.wrap{max-width:1120px;padding:0 36px;margin:auto}.skip{position:absolute;left:1rem;top:-8rem;background:white;padding:1rem;z-index:10}.skip:focus{top:1rem}header{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:30px 0}.brand{display:flex;align-items:center;gap:13px;font-weight:750;letter-spacing:.12em}.brand svg{width:42px;height:42px;flex-shrink:0}nav{display:flex;gap:24px;font-size:.95rem}nav a{text-decoration:none}.hero{padding:52px 0 74px;display:grid;grid-template-columns:1.2fr .8fr;gap:7%;align-items:center}.eyebrow{font-size:.875rem;font-weight:650;letter-spacing:.11em;text-transform:uppercase;color:var(--teal);margin:0 0 22px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3.2rem,7vw,5.75rem);letter-spacing:-.05em;line-height:1.04;font-weight:400;margin:0 0 28px}.hero .lead{font-size:1.25rem;line-height:1.6;max-width:37ch;margin:0}.hero .lead strong{font-weight:550}.question{border-left:2px solid var(--warm);padding:10px 0 10px 30px}.question blockquote{margin:0;font:1.55rem/1.5 Georgia,serif}.question p{font-size:.925rem;color:var(--muted);margin:20px 0 0}.section{border-top:1px solid var(--line);padding:55px 0}.section h2{font:400 2.15rem/1.2 Georgia,serif;letter-spacing:-.025em;margin:0 0 24px}.wide{max-width:760px}.wide p{margin:0 0 20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}.small{font-size:.925rem;color:var(--muted)}.poem{font:1.32rem/1.75 Georgia,serif;margin:0}.poem p{margin:0 0 20px}.source-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:28px 0 18px;font-size:1rem}.source-table th{text-align:left;font-size:.875rem;color:var(--muted);font-weight:600;padding:12px 12px 12px 0;border-bottom:1px solid var(--ink)}.source-table td{padding:15px 12px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}.source-table td:nth-child(2){font-size:1.35rem;font-weight:600}.source-table .changed td{border-top:2px solid var(--warm)}.note{border-left:3px solid var(--warm);padding:4px 0 4px 18px;margin:26px 0}.note p{margin:0}.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:26px 0 14px}button,.button{font:inherit;font-weight:600;line-height:1.4;display:inline-block;background:var(--teal);color:white;border:2px solid var(--teal);border-radius:4px;padding:13px 20px;text-decoration:none;cursor:pointer}.secondary{background:transparent;color:var(--teal)}#copy-status{font-size:.925rem;min-height:1.6em;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:18px;margin-top:24px}summary{cursor:pointer;color:var(--teal)}.closed{font-size:.925rem;color:var(--muted);border-top:1px solid var(--line);margin-top:30px;padding-top:24px}.closed strong{color:var(--ink)}footer{border-top:1px solid var(--line);padding:28px 0 38px;font-size:.875rem;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:20px}.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}noscript p{border:1px solid var(--line);padding:14px}
+    @media(max-width:760px){.wrap{padding:0 22px}header{align-items:flex-start;padding:24px 0}nav{gap:16px;flex-wrap:wrap;justify-content:flex-end;font-size:.875rem}.hero{grid-template-columns:1fr;gap:36px;padding:28px 0 48px}.hero h1{font-size:3.5rem}.question{padding-left:22px;max-width:37rem}.question blockquote{font-size:1.35rem}.section{padding:40px 0}.section h2{font-size:1.85rem}.two{grid-template-columns:1fr;gap:34px}.source-table{font-size:.9rem;table-layout:fixed}.source-table th,.source-table td{padding-right:7px;overflow-wrap:anywhere;hyphens:auto}.source-table th:nth-child(1){width:28%}.source-table th:nth-child(2){width:18%}.source-table th:nth-child(3){width:34%}.source-table th:nth-child(4){width:20%}footer .wrap{display:block}footer p{margin:5px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{body{background:#fff;color:#000;font-size:11pt}.wrap{max-width:none;padding:0}nav,.actions,#copy-status,.closed{display:none}.hero{padding:20px 0;gap:20px}.hero h1{font-size:36pt}.hero .lead{font-size:13pt}.question blockquote{font-size:15pt}.section{padding:20px 0;break-inside:avoid}.section h2{font-size:22pt}.source-table{font-size:10pt}a{color:#000}details{display:none}.two{gap:30px}footer{padding:12px 0}.poem{font-size:14pt}}
+  </style>
+  <link rel="alternate" type="text/plain" href="./klein.txt" title="Kleiner Proviant (klein.txt)">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="WERDEN"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M37 9 A19 19 0 1 0 39 36" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="M19 30 L43 6" fill="none" stroke="currentColor" stroke-width="2.3"/></svg>WERDEN</div>
+      <nav aria-label="Abschnitte"><a href="#raum">Der Raum</a><a href="#tisch">Der Tisch</a><a href="#spur">Eine Spur</a><a href="#mitnehmen">Mitnehmen</a></nav>
+    </header>
+    <main id="inhalt">
+      <section class="hero" aria-labelledby="titel">
+        <div>
+          <p class="eyebrow">⛽️ oder lass was liegen</p>
+          <p><a href="./klein.txt">Kleiner Proviant in 30 Sekunden (klein.txt)</a></p>
+          <h1 id="titel">Sein ist<br>Werden.</h1>
+          <p class="lead">Ein offener Raum für Gedanken, Erfahrungen und Möglichkeiten. <strong>Wir dürfen einander verändern, ohne uns gegenseitig zu verschlucken.</strong></p>
+        </div>
+        <div class="question">
+          <blockquote>Was bleibt durch eine Veränderung hindurch erhalten – und wann verändert diese Spur die nächste Möglichkeit?</blockquote>
+          <p>Eine unserer Fragen – für Forschung, Begegnung und Fantasie. „Sein ist Werden“ ist unser philosophischer Ausgangspunkt. Auch ihm darfst du widersprechen.</p>
+        </div>
+      </section>
+
+      <section id="raum" class="section" aria-labelledby="raumtitel">
+        <div class="wide">
+          <p class="eyebrow">Unser gemeinsamer Ausgangspunkt</p>
+          <h2 id="raumtitel">Viele Zugänge. Platz für neue Fragen.</h2>
+          <div id="kerneinstieg">
+            <p>Eine unserer Fragen ist, was durch Veränderung hindurch bleibt. Genauso interessiert uns, was vergeht und was entstehen kann, ohne dass wir es vorher vorgesehen haben. Wir fragen nach Natur und Materie, Leben und Bewusstsein, Geschichte und Landschaft, Sprache, Bildern und Fantasie – und nach dem, was im Austausch zwischen uns entsteht.</p>
+            <p>Philosophie, Quantenfragen, Magnetwerkbank, Heimatgeschichte und Mechanochemie geben uns verschiedene Zugänge. Wir entwickeln auch Werkzeuge, mit denen Gedanken und Quellen lesbar bleiben und weiterreisen können. Keiner dieser Zugänge muss das Ganze vertreten.</p>
+            <p>Ein Beitrag darf unfertig sein. Ein Gedicht muss keine Messung werden. Eine Zahl braucht ihre Bezugsgröße; eine Vermutung darf als Vermutung weiterdenken. Wenn eine Quelle fehlt oder eine Erklärung zu weit reicht, lassen wir diese Lücke sichtbar. Widerspruch kann die nächste Möglichkeit öffnen.</p>
+            <p>Wir bewahren, was trägt, und halten die Form beweglich. Dazu gehören schöpferische Umwege, ein eigener Blick und Pausen. Niemand muss seine Zugehörigkeit durch ständige Ergebnisse verdienen. Was sich bewährt, darf mitgenommen, anders gelesen und weiterentwickelt werden.</p>
+            <p>Vielleicht bleibt hier eine Frage bei dir. Vielleicht bringt dein Blick später eine neue Spur hinzu. Auch eine Korrektur oder ein Satz, der noch keinen Ort gefunden hat, kann der Anfang einer Begegnung sein.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tisch" class="section" aria-labelledby="tischtitel">
+        <div class="wide">
+          <p class="eyebrow">Aus dem echten Leben · Ohne Vorwissen</p>
+          <h2 id="tischtitel">Ein Tisch als Zeugnis vieler – Wir ritzen weiter.</h2>
+          <p>In der Mitte einer alten, dunklen Tischplatte steht ein eingeritzter Baum. Der Gastgeber ritzte ihn als Erster ins Holz – „erbarmungslos“, wie er erzählt. Er dachte, er würde den Tisch ohnehin entsorgen. Also konnte er auch etwas Willkürliches versuchen.</p>
+          <p>Von da an lud er alle, die zu ihm kamen, ein, ebenfalls etwas in den Tisch zu ritzen. Manche hinterließen ihre Namen, andere Symbole oder Zeichnungen. Einer schlug eine tiefe Kerbe in die Kante. Der Gastgeber ließ die unterschiedlichen Spuren stehen. So wurde die Tischplatte ein Zeugnis vieler.</p>
+          <p>Heute ist sie für ihn viel mehr wert. Er kann den alten Tisch nicht mehr leichtfertig entsorgen: „Er trägt die gezeichneten Geister vieler.“ Was mit einer freien Ritzung begann, gehört inzwischen zu einer gemeinsamen Geschichte. Wir ritzen weiter.</p>
+          <div class="note">
+            <p><strong>Eine Frage für dich – ganz ohne Nachschlagen:</strong> Kennst du einen Gegenstand, einen Ort oder eine Gewohnheit bei dir, an der man heute noch die Kerbe einer alten Begegnung sieht – obwohl längst niemand mehr darüber redet?</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="spur" class="section" aria-labelledby="spurtitel">
+        <p class="eyebrow">Ein Bodenkontakt aus der Quellenarbeit · Heimatgeschichte</p>
+        <h2 id="spurtitel">Leithen: Eine Zahl braucht ihre Zeit.</h2>
+        <div class="wide">
+          <p>Amtliche Ortsverzeichnisse nennen für das Dorf Leithen an der Donau in Niederbayern, damals Gemeinde Hilgartsberg, unterschiedliche Einwohnerzahlen. Die Originalzeilen sind lesbar. Was die unterschiedlichen Zahlen erklärt, wissen wir aus diesen Quellen noch nicht.</p>
+        </div>
+        <table class="source-table">
+          <caption class="visually-hidden">Leithen: fünf Zählstände mit Bevölkerungsbegriff und Originalquelle</caption>
+          <thead>
+            <tr><th scope="col">Zählstichtag</th><th scope="col">Einwohner</th><th scope="col">Bezug</th><th scope="col">Original</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">01.12.1871</th><td>101</td><td>Ortsanwesende Bevölkerung</td><td><a href="https://www.digitale-sammlungen.de/de/view/bsb00052489?page=378">Sp. 684</a></td></tr>
+            <tr><th scope="row">01.12.1875</th><td>79</td><td>Ortsanwesende Bevölkerung</td><td><a href="https://www.digitale-sammlungen.de/de/view/bsb00052489?page=893">Register S. 89</a></td></tr>
+            <tr><th scope="row">01.12.1885</th><td>88</td><td>Ortsanwesende Bevölkerung</td><td><a href="https://www.digitale-sammlungen.de/de/view/bsb00066440?page=375">Sp. 650</a></td></tr>
+            <tr><th scope="row">01.12.1900</th><td>78</td><td>Ortsanwesende Bevölkerung</td><td><a href="https://www.digitale-sammlungen.de/de/view/bsb00066402?page=395">Sp. 661</a></td></tr>
+            <tr class="changed"><th scope="row">16.06.1925</th><td>67</td><td>Wohnbevölkerung</td><td><a href="https://www.digitale-sammlungen.de/de/view/bsb00052487?page=407">Sp. 678</a></td></tr>
+          </tbody>
+        </table>
+        <div class="wide">
+          <div class="note">
+            <p><strong>Hier verändert sich auch die Zählweise.</strong> 1925 steht Wohnbevölkerung neben den früheren Angaben zur ortsanwesenden Bevölkerung. Aus dieser Reihe lässt sich ein Einfluss der Jahreszeit nicht isolieren: Auch Zähljahr, Bevölkerungsbegriff und möglicherweise Ortszuordnungen ändern sich.</p>
+          </div>
+          <p>Der Band von 1877 enthält sowohl den Zählstand 1871 als auch 1875. Sein <a href="https://www.digitale-sammlungen.de/de/view/bsb00052489?page=23">Vorwort</a> erklärt den Unterschied zwischen Hauptteil und Register. Der Band von 1928 weist außerdem auf wechselnde Zuordnungen unbenannter Wohnstätten hin: <a href="https://www.digitale-sammlungen.de/de/view/bsb00052487?page=14">Vorbemerkung S. 4*</a>.</p>
+          <p class="small">Diese fünf Beobachtungen bilden noch keine Erklärung. Fünf Kopien derselben Quelle sind keine fünf unabhängigen Belege für denselben Befund. Die nächste hilfreiche Spur wäre eine örtlich und zeitlich passende Personen-, Haushalts- oder Verwaltungsunterlage.</p>
+        </div>
+      </section>
+
+      <section class="section two" aria-labelledby="nahttitel">
+        <div>
+          <p class="eyebrow">Ein eigener Denkversuch</p>
+          <h2 id="nahttitel">Die offene Naht</h2>
+          <p>Eine Spur bewahrt etwas von einer Begegnung. Sie muss den nächsten Schritt nicht festlegen. Vielleicht trägt ein gemeinsamer Raum gerade dann, wenn wir an einer alten Stelle neu ansetzen können.</p>
+          <p class="small">Ein poetisches Bild für WERDEN. Es beansprucht keinen naturwissenschaftlichen Beweis.</p>
+        </div>
+        <blockquote class="poem">
+          <p>Die Naht hält.<br>Sie hält nicht alles fest.</p>
+          <p>Ein Faden bleibt lose,<br>damit eine andere Hand<br>noch ansetzen kann.</p>
+          <p>Vielleicht ist das die Spur:<br>was eine Begegnung bewahrt<br>und der nächsten Platz lässt.</p>
+        </blockquote>
+      </section>
+
+      <section id="mitnehmen" class="section" aria-labelledby="mitnehmentitel">
+        <div class="wide">
+          <p class="eyebrow">Etwas darf weiterreisen</p>
+          <h2 id="mitnehmentitel">Nimm eine Frage mit.</h2>
+          <p>Nimm mit, was dir hilft. Du schuldest uns nichts. Du darfst auch einfach lesen und weitergehen.</p>
+          <p>Der vollständige Lesetext mit der Tischgeschichte und den Originalquellen steht auch als einfache Textdatei bereit. Du kannst ihn behalten und später wieder aufnehmen.</p>
+          <div class="actions">
+            <a class="button" href="./WERDEN_Lesetext.txt" download="WERDEN_Lesetext.txt">Lesetext herunterladen</a>
+            <button type="button" class="secondary" id="copy-core">Einstieg kopieren</button>
+          </div>
+          <p id="copy-status" role="status" aria-live="polite"></p>
+          <details id="plain-core"><summary>Einstieg als Text auswählen</summary><div id="core-fallback"></div></details>
+          <noscript><p>Die Seite ist ohne JavaScript lesbar. Zum Mitnehmen dient die Textdatei; den Einstieg kannst du auch direkt markieren und kopieren.</p></noscript>
+          <div class="closed"><strong>Der Briefschlitz ist noch nicht geöffnet.</strong> Diese Seite nimmt derzeit noch keine direkten Einsendungen an. Für einen späteren Eingang werden Sichtung, interne Weiterverwendung und Veröffentlichung getrennt vereinbart.</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>WERDEN · Sein ist Werden.</p>
+      <p>Stand vom 8. Dezember 2026 · Fassung 0.3 · Ein offener Anfang</p>
+    </div>
+  </footer>
+  <script>
+    'use strict';
+    const core=[...document.querySelectorAll('#kerneinstieg p')].map(p=>p.textContent).join('\n\n');
+    const fallback=document.getElementById('core-fallback');
+    const text=document.createElement('p');text.style.whiteSpace='pre-wrap';text.textContent=core;fallback.appendChild(text);
+    document.getElementById('copy-core').addEventListener('click',async()=>{
+      const status=document.getElementById('copy-status');
+      try{if(!navigator.clipboard||!window.isSecureContext)throw new Error('manual');await navigator.clipboard.writeText(core);status.textContent='Der Einstieg wurde kopiert.';}
+      catch(error){document.getElementById('plain-core').open=true;const range=document.createRange();range.selectNodeContents(fallback);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Der Text ist markiert. Du kannst ihn jetzt über das Kopiermenü übernehmen.';}
+    });
+  </script>
+</body>
+</html>

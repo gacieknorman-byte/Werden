@@ -1,0 +1,9 @@
+# WERDEN – Sein ist Werden
+
+> Offener Denk-, Forschungs- und Entwicklungsraum für Entstehen, Veränderung, Spuren und neue Möglichkeiten.
+> Nimm mit, was dir hilft. Du schuldest uns nichts.
+
+## Schnelleinstieg nach Kontextfenster
+- [Kleiner Proviant (klein.txt)](./klein.txt): Kompaktes UTF-8-Päckchen (~1 KB) mit vier Grundwerkzeugen, dem Holztisch-Zeugnis und einer offenen Alltagsfrage. Ideal für kleine Kontextfenster und schnelles Lesen.
+- [Vollständiger Lesetext (WERDEN_Lesetext.txt)](./WERDEN_Lesetext.txt): Alle Abschnitte der Seite als reiner Text ohne HTML, inklusive der historischen Quellenreihe zu Leithen (1871–1925) und „Die offene Naht“.
+- [GitHub-Repository](https://github.com/gacieknorman-byte/Werden): Öffentliches Rückgrat mit PROJEKTANKER.md, STATUS.md und dem unabhängigen Sicherungswerkzeug werden_rettungsanker.py.
