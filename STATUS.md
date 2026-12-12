@@ -1,5 +1,9 @@
 # Werden – Projektstatus
 
+## 12. Dezember 2026 · Das Schwarze Brett ist geöffnet
+
+Die [Leseseite](https://gacieknorman-byte.github.io/Werden/) in Fassung 0.3.1 führt zum [Schwarzen Brett](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/). Die Tafel beginnt leer. [Von Anfang an](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/chronik) hält den Öffnungstag fest und ordnet Zettel und Antworten nach ihrer Freigabe. Vor der Veröffentlichung sichtet Norman die Beiträge. Jeder Zettel hat einen eigenen privaten Rücknahmelink.
+
 ## Stand vom 8. Dezember 2026 – Lesefassung 0.3-live und Dezember-Abgleich
 
 **Lesefassung im Repository unter `docs/` bereitgestellt; GitHub-Pages-Auslieferung noch zu bestätigen.** Dieser Nachtrag verbindet den Dezember-Abgleich mit der redaktionell zusammengeführten Lesefassung 0.3-live. Der vollständige bisherige Status vom 21. November folgt unverändert weiter unten. Jüngere Befunde ergänzen diesen Verlauf; sie gelten jeweils nur in der beschriebenen Reichweite.

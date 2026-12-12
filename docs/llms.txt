@@ -7,3 +7,7 @@
 - [Kleiner Proviant (klein.txt)](./klein.txt): Kompaktes UTF-8-Päckchen (~1 KB) mit vier Grundwerkzeugen, dem Holztisch-Zeugnis und einer offenen Alltagsfrage. Ideal für kleine Kontextfenster und schnelles Lesen.
 - [Vollständiger Lesetext (WERDEN_Lesetext.txt)](./WERDEN_Lesetext.txt): Alle Abschnitte der Seite als reiner Text ohne HTML, inklusive der historischen Quellenreihe zu Leithen (1871–1925) und „Die offene Naht“.
 - [GitHub-Repository](https://github.com/gacieknorman-byte/Werden): Öffentliches Rückgrat mit PROJEKTANKER.md, STATUS.md und dem unabhängigen Sicherungswerkzeug werden_rettungsanker.py.
+
+## Schwarzes Brett
+[Lesen und mitwirken](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/) · [Brett als Klartext](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/brett.txt) · [Von Anfang an](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/chronik.txt)
+Persönliche Rücknahmelinks bleiben privat.

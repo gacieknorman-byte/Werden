@@ -31,7 +31,7 @@ Unfertiges, schöpferische Umwege und Pausen haben ihren eigenen Platz. Ein Beit
 | [ChatGPT-Anker](chatgpt_anker_2026-10-24.md) und [Gemini-Anker](Gemini_Sicherung/gemini_anker.md) | Gewachsene Gesprächshaltung der jeweiligen Stimme |
 | [Rettungsanker](werden_rettungsanker.py) und [Fensterprogramm](Werden_Fenster.pyw) | Dateien sichern, vergleichen und wiederherstellen |
 
-Die Lesefassung liegt im Repository unter `docs/`. Die vorgesehene [GitHub-Pages-Adresse](https://gacieknorman-byte.github.io/Werden/) wird nach der Freischaltung von `main` / `docs` erreichbar; der aktuelle Veröffentlichungsstand steht in [STATUS.md](STATUS.md).
+Zur [Leseseite](https://gacieknorman-byte.github.io/Werden/) gehört das [Schwarze Brett](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/). Die freigegebenen Zettel sind auch [als Klartext](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/brett.txt) lesbar. Den Verlauf dokumentiert [STATUS.md](STATUS.md).
 
 Für die Offline-Weitergabe können diese Texte als Markdown mitgenommen werden. Für den technischen Rettungsanker gehören beide Programmdateien zusammen. Bei einer technischen Gegenprobe die Dateifassung, die Umgebung und das tatsächliche Ergebnis notieren.
 

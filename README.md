@@ -14,7 +14,9 @@ Der [gemeinsame Projektanker](PROJEKTANKER.md) hilft beim Wiederaufnehmen. Der [
 
 **Ein kleiner Anfang:** [Leseseite im Repository](docs/index.html), [klein.txt](docs/klein.txt) und [vollständiger Lesetext](docs/WERDEN_Lesetext.txt). Der Tisch mit seiner Kerbe, die Leithen-Spur und „Die offene Naht“ laden ohne Recherchepflicht zum Weiterdenken ein.
 
-**Vorgesehene Webadresse:** [WERDEN auf GitHub Pages](https://gacieknorman-byte.github.io/Werden/). Die Lesefassung ist unter `docs/` bereitgestellt. Die tatsächliche Auslieferung wird nach dem Pages-Schalter (`main` / `docs`) geprüft; der Briefschlitz bleibt geschlossen.
+[WERDEN lesen](https://gacieknorman-byte.github.io/Werden/) · [Schwarzes Brett](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/) · [Von Anfang an](https://werden-schwarzes-brett.jaunty-rose-5483.chatgpt.site/chronik)
+
+Du kannst dort lesen, einen Zettel dalassen oder antworten. Norman sichtet jeden Beitrag vor der Freigabe. Mit deinem persönlichen Link kannst du ihn zurücknehmen.
 
 **Sicherungen wiederherstellen.** Bewahre beide Programmdateien des Rettungsankers zusammen mit der Sicherung auf. Die Kommandozeilenfassung vom 28. Oktober 2026 weist neuere Sicherungen ab, wenn ein Dateiname ein geschütztes Leerzeichen (`U+00A0`) enthält. Mit der zum Sichern verwendeten Fassung ließ sich der Testfall wiederherstellen.
 
